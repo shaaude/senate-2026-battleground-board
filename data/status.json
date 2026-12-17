@@ -1,5 +1,5 @@
 {
- "markets_checked_at": "2026-12-16T18:52:23Z",
+ "markets_checked_at": "2026-12-17T00:52:57Z",
  "kalshi": {
   "updated": [],
   "errors": {
@@ -41,9 +41,10 @@
   }
  },
  "polymarket": {
-  "updated": [],
+  "updated": [
+   "AL"
+  ],
   "errors": {
-   "AL": "ValueError: no matching open Polymarket event (alabama-senate-election-winner)",
    "AK": "ValueError: no party contracts found",
    "AR": "ValueError: no party contracts found",
    "CO": "ValueError: no party contracts found",
