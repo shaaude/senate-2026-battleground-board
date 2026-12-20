@@ -1,5 +1,5 @@
 {
- "markets_checked_at": "2026-12-20T00:09:37Z",
+ "markets_checked_at": "2026-12-20T05:18:27Z",
  "kalshi": {
   "updated": [],
   "errors": {
@@ -14,7 +14,7 @@
    "IL": "ValueError: no party contracts found",
    "IA": "ValueError: no party contracts found",
    "KS": "ValueError: no party contracts found",
-   "KY": "ValueError: no Kalshi event among ['SENATEKY-26']: HTTP Error 404: Not Found",
+   "KY": "ValueError: no Kalshi event among ['SENATEKY-26']: HTTP Error 507: Unknown",
    "LA": "ValueError: no party contracts found",
    "ME": "ValueError: no party contracts found",
    "MA": "ValueError: no party contracts found",
