@@ -1,5 +1,5 @@
 {
- "markets_checked_at": "2026-12-31T01:59:22Z",
+ "markets_checked_at": "2026-12-31T09:16:57Z",
  "kalshi": {
   "updated": [],
   "errors": {
@@ -23,18 +23,18 @@
    "MS": "ValueError: no Kalshi event among ['SENATEMS-26']: None",
    "MT": "ValueError: no Kalshi event among ['SENATEMT-26']: None",
    "NE": "ValueError: no Kalshi event among ['SENATENE-26']: None",
-   "NH": "ValueError: no Kalshi event among ['SENATENH-26']: HTTP Error 429: Too Many Requests",
-   "NJ": "ValueError: no Kalshi event among ['SENATENJ-26']: HTTP Error 429: Too Many Requests",
+   "NH": "ValueError: no Kalshi event among ['SENATENH-26']: None",
+   "NJ": "ValueError: no Kalshi event among ['SENATENJ-26']: None",
    "NM": "ValueError: no Kalshi event among ['SENATENM-26']: None",
    "NC": "ValueError: no Kalshi event among ['SENATENC-26']: None",
-   "OH": "ValueError: no Kalshi event among ['SENATEOHS-26', 'SENATEOH-26']: HTTP Error 429: Too Many Requests",
+   "OH": "ValueError: no Kalshi event among ['SENATEOHS-26', 'SENATEOH-26']: HTTP Error 404: Not Found",
    "OK": "ValueError: no Kalshi event among ['SENATEOK-26']: None",
    "OR": "ValueError: no Kalshi event among ['SENATEOR-26']: None",
    "RI": "ValueError: no Kalshi event among ['SENATERI-26']: None",
    "SC": "ValueError: no Kalshi event among ['SENATESC-26']: None",
    "SD": "ValueError: no Kalshi event among ['SENATESD-26']: None",
    "TN": "ValueError: no Kalshi event among ['SENATETN-26']: None",
-   "TX": "ValueError: no Kalshi event among ['SENATETX-26']: HTTP Error 429: Too Many Requests",
+   "TX": "ValueError: no Kalshi event among ['SENATETX-26']: None",
    "VA": "ValueError: no Kalshi event among ['SENATEVA-26']: None",
    "WV": "ValueError: no Kalshi event among ['SENATEWV-26']: None",
    "WY": "ValueError: no Kalshi event among ['SENATEWY-26']: None"
